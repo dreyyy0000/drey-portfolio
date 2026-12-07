@@ -8,7 +8,7 @@ Desenvolvimento web, experiências interativas e interfaces modernas.
 
 <br />
 
-<a href="https://dreyyy0000.github.io/portfolio/">
+<a href="https://dreyyy0000.github.io/drey-portfolio/">
   <img src="https://img.shields.io/badge/ACESSAR_PORTFÓLIO-0C0C0C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar portfólio" />
 </a>
 <a href="https://github.com/dreyyy0000">
@@ -122,13 +122,13 @@ Você pode visualizar o projeto diretamente no navegador utilizando o VS Code.
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/dreyyy0000/portfolio.git
+git clone https://github.com/dreyyy0000/drey-portfolio.git
 ```
 
 ### 2. Acesse a pasta
 
 ```bash
-cd portfolio
+cd drey-portfolio
 ```
 
 ### 3. Abra no VS Code
