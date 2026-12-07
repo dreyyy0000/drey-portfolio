@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  html, body, #root {
+    background: #0C0C0C;
+    font-family: 'Kanit', sans-serif;
+    scroll-behavior: smooth;
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (pointer: fine) {
+    html {
+      overscroll-behavior: none;
+    }
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.hero-heading {
+  background: linear-gradient(180deg, #646973 0%, #BBCCD7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Portrait Container (stationary head, interactive WebGL mesh + natural blinking) */
+.hero-portrait-wrap {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  width: 340px;
+  touch-action: pan-y;
+}
+
+@media (min-width: 640px) {
+  .hero-portrait-wrap {
+    width: 440px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-portrait-wrap {
+    width: 520px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-portrait-wrap {
+    width: clamp(460px, 68vh, 42vw);
+  }
+}
+
+.hero-portrait-inner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  touch-action: pan-y;
+}
+
+.hero-portrait-inner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+#faceGl {
+  position: absolute;
+  left: -32.5%;
+  top: -32.5%;
+  width: 165%;
+  height: 165%;
+  pointer-events: none;
+}
+
+.js-texto-part {
+  width: 100%;
+  height: 170px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(0, 0, 0, 0.25);
+  display: block;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+
+@media (min-width: 640px) {
+  .js-texto-part {
+    height: 190px;
+  }
+}
+
+@keyframes float-a {
+  0%, 100% {
+    transform: translate3d(0, -8px, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(0, 10px, 0) rotate(3deg);
+  }
+}
+
+@keyframes float-b {
+  0%, 100% {
+    transform: translate3d(0, 10px, 0) rotate(2.5deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(-2.5deg);
+  }
+}
+
+.animate-float-a {
+  animation: float-a 6s ease-in-out infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.animate-float-b {
+  animation: float-b 6.6s ease-in-out infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html, body, #root {
+    scroll-behavior: auto;
+  }
+
+  .animate-float-a,
+  .animate-float-b {
+    animation: none !important;
+    transform: none !important;
+  }
+}
