@@ -160,7 +160,7 @@ Para publicar:
 
 Após a publicação, o site ficará disponível em:
 
-**https://dreyyy0000.github.io/portfolio/**
+**https://dreyyy0000.github.io/drey-portfolio/**
 
 ---
 
