@@ -1,4 +1,8 @@
-# 🌌 DREY — PORTFÓLIO PESSOAL
+**🌐 Portfólio publicado!**
+
+Meu portfólio já está disponível online através do GitHub Pages.
+
+[Acessar DREY Portfolio](https://dreyyy0000.github.io/drey-portfolio/)
 
 <div align="center">
 
