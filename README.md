@@ -1,123 +1,176 @@
- <div align="center">
-
 # 🌌 DREY — PORTFÓLIO PESSOAL
 
-### Andrey Lucas | Desenvolvedor Full Stack Júnior
+<div align="center">
 
-Desenvolvimento web, experiências interativas e interfaces modernas.
+### ANDREY LUCAS | DESENVOLVEDOR FULL STACK JÚNIOR
 
-<br />
+**Ideias ganham vida em código.**
 
-<a href="https://dreyyy0000.github.io/drey-portfolio/">
-  <img src="https://img.shields.io/badge/ACESSAR_PORTFÓLIO-0C0C0C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar portfólio" />
-</a>
-<a href="https://github.com/dreyyy0000">
-  <img src="https://img.shields.io/badge/GITHUB-0C0C0C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+Um espaço onde desenvolvimento web, criatividade e experiências interativas se encontram.
 
-<br /><br />
+<br>
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Canvas_2D-0C0C0C?style=flat-square&logo=html5&logoColor=white" alt="Canvas 2D" />
-<img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
+[![Acessar Portfólio](https://img.shields.io/badge/🌐_ACESSAR_PORTFÓLIO-0C0C0C?style=for-the-badge)](https://dreyyy0000.github.io/drey-portfolio/)
+[![GitHub](https://img.shields.io/badge/GITHUB-DREYYY0000-181717?style=for-the-badge&logo=github)](https://github.com/dreyyy0000)
 
-<br /><br />
+<br>
 
-> **"Ideias ganham vida em código."**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Canvas](https://img.shields.io/badge/Canvas_2D-0C0C0C?style=flat-square&logo=html5&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
 
 </div>
 
 ---
 
+## 📑 Índice
+
+- [Sobre o projeto](#-sobre-o-projeto)
+- [Demonstração](#-demonstração)
+- [Funcionalidades](#-funcionalidades)
+- [Tecnologias utilizadas](#-tecnologias-utilizadas)
+- [Identidade visual](#-identidade-visual)
+- [Como executar](#-como-executar-localmente)
+- [Publicação](#-publicação)
+- [Sobre o desenvolvedor](#-sobre-o-desenvolvedor)
+- [Contato](#-contato)
+
+---
+
 ## 🎯 Sobre o projeto
 
-Este repositório contém o código-fonte do meu portfólio pessoal, desenvolvido para apresentar minha trajetória, habilidades, projetos e experiências na área de tecnologia.
+O **DREY Portfolio** é meu portfólio pessoal, desenvolvido para apresentar minha trajetória na tecnologia, minhas habilidades, meus projetos e minha evolução como desenvolvedor.
 
-Mais do que uma página de apresentação, o projeto foi pensado para proporcionar uma experiência visual interativa, combinando design moderno, animações, efeitos visuais e elementos desenvolvidos para tornar a navegação mais envolvente.
+Mais do que uma página de apresentação, o projeto foi pensado para proporcionar uma experiência digital interativa, combinando identidade visual, animações, efeitos gráficos e elementos dinâmicos.
 
-A proposta é unir **criatividade, tecnologia, desempenho e experiência do usuário** em uma única experiência web.
+A proposta é explorar as possibilidades do desenvolvimento web, demonstrando como diferentes tecnologias podem trabalhar juntas para transformar ideias em experiências digitais.
+
+**Principais objetivos:**
+
+- Construir uma identidade visual única.
+- Explorar animações e interações utilizando JavaScript.
+- Desenvolver experiências gráficas com Canvas 2D e WebGL.
+- Aplicar conceitos de design e experiência do usuário.
+- Criar uma interface moderna, responsiva e intuitiva.
+
+---
+
+## 🖥️ Demonstração
+
+<div align="center">
+
+### Explore o projeto em funcionamento
+
+[![Visualizar portfólio](https://img.shields.io/badge/CLIQUE_AQUI_PARA_VISUALIZAR-0C0C0C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dreyyy0000.github.io/drey-portfolio/)
+
+**🔗 https://dreyyy0000.github.io/drey-portfolio/**
+
+</div>
+
+---
 
 ## ✨ Funcionalidades
 
-O portfólio é organizado em cinco seções principais:
+O portfólio é dividido em cinco seções principais, cada uma com uma proposta visual e funcional própria.
 
-### 01. Hero — Identidade visual
+### 01. Hero — Primeira impressão
 
-- Apresentação pessoal com tipografia marcante.
-- Retrato interativo com animações.
+A apresentação inicial do portfólio, desenvolvida para transmitir minha identidade como desenvolvedor.
+
+- Tipografia marcante e identidade visual minimalista.
+- Retrato com animações interativas.
 - Navegação para as principais seções.
-- Elementos visuais e animações em segundo plano.
+- Elementos visuais animados em segundo plano.
 - Botão de contato com interação magnética.
 
 ### 02. Particle Showcase — Universo de partículas
 
-Uma experiência visual construída com partículas e simulações interativas.
+Uma experiência gráfica interativa desenvolvida com Canvas 2D.
 
 - Frases formadas por partículas luminosas.
-- Efeitos de dispersão e atração.
+- Efeitos de dispersão, atração e movimentação.
 - Interação com mouse e dispositivos touchscreen.
-- Composição tecnológica em partículas.
-- Animações desenvolvidas com Canvas 2D.
+- Composições visuais inspiradas no universo tecnológico.
+- Renderização dinâmica utilizando JavaScript.
 
-### 03. About — Sobre mim
+### 03. About — Minha trajetória
 
-Uma seção dedicada à minha trajetória e apresentação profissional.
+Uma seção dedicada à apresentação pessoal e profissional.
 
-- Informações pessoais e profissionais.
+- Informações sobre minha trajetória.
+- Apresentação das minhas habilidades e interesses.
 - Textos com animações progressivas.
 - Elementos tridimensionais flutuantes.
-- Transições suaves durante a rolagem.
+- Transições suaves durante a navegação.
 
 ### 04. Services — Áreas de atuação
 
-Apresentação das principais áreas de desenvolvimento que estudo e exploro:
+Apresentação das áreas que estudo e exploro no desenvolvimento de soluções digitais.
 
 1. Desenvolvimento Full Stack.
-2. Desenvolvimento de websites modernos.
+2. Criação de websites modernos.
 3. Experiências web interativas e 3D.
 4. APIs e integrações.
 5. Animações e otimização de performance.
 
 ### 05. Projects — Projetos e conexões
 
-Uma área dedicada à apresentação de projetos e acesso aos meus canais profissionais.
+Uma seção voltada à apresentação dos meus trabalhos e canais profissionais.
 
-- Elementos visuais animados.
-- Links para meus repositórios.
+- Apresentação de projetos.
+- Links para repositórios do GitHub.
 - Acesso às minhas redes profissionais.
-- Navegação com interações suaves.
+- Elementos gráficos animados.
+- Interações e transições durante a navegação.
 
 ---
 
-## ⚙️ Tecnologias e recursos
+## ⚙️ Tecnologias utilizadas
 
-O projeto utiliza tecnologias nativas da web e recursos gráficos para desenvolver suas experiências interativas.
+O projeto explora tecnologias fundamentais do desenvolvimento web e recursos gráficos para construir uma experiência interativa.
 
-| Tecnologia | Aplicação |
-|---|---|
-| **HTML5** | Estruturação semântica e acessível |
-| **CSS3** | Layouts responsivos, animações e efeitos visuais |
-| **JavaScript** | Lógica, interatividade e manipulação dinâmica |
-| **Canvas 2D** | Simulações e renderização de partículas |
-| **WebGL / GLSL** | Efeitos gráficos e shaders executados na GPU |
+| Tecnologia | Aplicação no projeto |
+|:---|:---|
+| HTML5 | Estrutura e organização do conteúdo |
+| CSS3 | Estilização, layouts responsivos e animações |
+| JavaScript | Lógica, interatividade e manipulação dinâmica |
+| Canvas 2D | Renderização e simulação de partículas |
+| WebGL | Recursos gráficos acelerados pela GPU |
+| GLSL | Desenvolvimento de shaders gráficos |
 
-### 🎨 Identidade visual
+### 🧠 Conceitos explorados
 
-O design segue uma identidade minimalista e tecnológica, com predominância de tons escuros, elementos metálicos e animações sutis.
+- Manipulação do DOM.
+- Animações e transições.
+- Renderização gráfica.
+- Interatividade em tempo real.
+- Design responsivo.
+- Experiência do usuário (UX).
+- Otimização de elementos visuais.
 
-- **Fundo principal:** `#0C0C0C`
-- **Texto principal:** `#D7E2EA`
-- **Texto secundário:** `#BBCCD7`
-- **Contraste:** `#E8EFF6`
-- **Tipografia:** Kanit
+---
+
+## 🎨 Identidade visual
+
+A identidade do projeto segue uma estética minimalista, tecnológica e contemporânea.
+
+A combinação de tons escuros, tipografia expressiva, elementos metálicos e animações sutis busca criar uma experiência visual consistente.
+
+| Elemento | Valor |
+|:---|:---|
+| Fundo principal | `#0C0C0C` |
+| Texto principal | `#D7E2EA` |
+| Texto secundário | `#BBCCD7` |
+| Contraste | `#E8EFF6` |
+| Tipografia | Kanit |
 
 ---
 
 ## 🚀 Como executar localmente
 
-Você pode visualizar o projeto diretamente no navegador utilizando o VS Code.
+Você pode clonar o repositório e executar o projeto diretamente no seu computador.
 
 ### 1. Clone o repositório
 
@@ -125,56 +178,64 @@ Você pode visualizar o projeto diretamente no navegador utilizando o VS Code.
 git clone https://github.com/dreyyy0000/drey-portfolio.git
 ```
 
-### 2. Acesse a pasta
+### 2. Entre na pasta do projeto
 
 ```bash
 cd drey-portfolio
 ```
 
-### 3. Abra no VS Code
+### 3. Abra no Visual Studio Code
 
 ```bash
 code .
 ```
 
-### 4. Execute o projeto
+### 4. Execute utilizando Live Server
 
-Abra o arquivo `index.html` utilizando a extensão **Live Server**.
+Abra o arquivo `index.html` com a extensão **Live Server** do Visual Studio Code.
 
-O projeto será aberto automaticamente no navegador.
+O projeto será carregado automaticamente no navegador.
 
 ---
 
 ## 🌍 Publicação — GitHub Pages
 
-Este projeto pode ser hospedado gratuitamente utilizando o GitHub Pages.
+O portfólio está disponível publicamente por meio do GitHub Pages.
 
-Para publicar:
+Para configurar a publicação:
 
 1. Acesse as configurações do repositório.
-2. Entre na seção **Settings → Pages**.
+2. Entre em **Settings → Pages**.
 3. Em **Build and deployment**, selecione `Deploy from a branch`.
 4. Escolha a branch `main`.
 5. Selecione a pasta `/ (root)`.
 6. Clique em **Save**.
 
-Após a publicação, o site ficará disponível em:
+### 🔗 Acesse a versão publicada
 
-**https://dreyyy0000.github.io/drey-portfolio/**
+https://dreyyy0000.github.io/drey-portfolio/
 
 ---
 
-## 🎓 Sobre o desenvolvedor
+## 👨‍💻 Sobre o desenvolvedor
 
-Olá! Sou **Andrey Lucas**, também conhecido como Drey.
+Olá! Sou **Andrey Lucas**, também conhecido como **Drey**.
 
 Sou desenvolvedor Full Stack Júnior e estudante de Análise e Desenvolvimento de Sistemas na FIAP, em São Paulo.
 
 Tenho interesse em desenvolvimento web, criação de interfaces modernas, experiências interativas e construção de soluções digitais.
 
-Atualmente, estou aprofundando meus conhecimentos em React, bancos de dados e desenvolvimento de aplicações.
+Atualmente, estou aprofundando meus conhecimentos em:
 
-Acredito que a tecnologia vai além de escrever código: ela também envolve criatividade, resolução de problemas e atenção à experiência de quem utiliza aquilo que desenvolvemos.
+- HTML5, CSS3 e JavaScript.
+- React e desenvolvimento de interfaces.
+- Bancos de dados e SQL.
+- Python.
+- Desenvolvimento Full Stack.
+
+Acredito que programar vai muito além de escrever código. É transformar ideias em soluções, resolver problemas e construir experiências que façam sentido para as pessoas.
+
+**Meu objetivo é continuar evoluindo como desenvolvedor e transformar criatividade em tecnologia.**
 
 ---
 
@@ -182,17 +243,15 @@ Acredito que a tecnologia vai além de escrever código: ela também envolve cri
 
 <div align="center">
 
-<a href="https://github.com/dreyyy0000">
-  <img src="https://img.shields.io/badge/GitHub-dreyyy0000-181717?style=for-the-badge&logo=github" alt="GitHub" />
-</a>
-<a href="https://www.instagram.com/dreyyy_0001/">
-  <img src="https://img.shields.io/badge/Instagram-@dreyyy__0001-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="mailto:andreyyllucas@gmail.com">
-  <img src="https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
-</a>
+[![GitHub](https://img.shields.io/badge/GITHUB-dreyyy0000-181717?style=for-the-badge&logo=github)](https://github.com/dreyyy0000)
 
-<br /><br />
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-@dreyyy__0001-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dreyyy_0001/)
+
+[![Email](https://img.shields.io/badge/EMAIL-ENTRAR_EM_CONTATO-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreyyllucas@gmail.com)
+
+<br>
+
+---
 
 **Desenvolvido com criatividade, tecnologia e café. ☕**
 
